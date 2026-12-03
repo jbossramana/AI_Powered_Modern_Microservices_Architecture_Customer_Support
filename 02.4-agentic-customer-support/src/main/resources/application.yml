@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: agentic-customer-support
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: llama3.2:latest
+          temperature: 0.1
+logging:
+      level:
+          root: INFO
+          org.springframework.ai: DEBUG
+          org.springframework.ai.chat.client: DEBUG
+          org.springframework.ai.tool: TRACE
+          com.example.agent: DEBUG
+
+      pattern:
+          console: "%d{HH:mm:ss} %-5level [%thread] %logger{36} - %msg%n"

@@ -1,0 +1,27 @@
+package rules
+
+// Reference DRL rules for the training discussion.
+// The running starter uses equivalent explicit Java checks in PolicyService.
+// Add a KIE runtime module to compile and execute these rules.
+
+rule "Security tickets are critical"
+when
+    $ticket : Ticket(category == "SECURITY")
+then
+    $ticket.setPriority("CRITICAL");
+    $ticket.setEscalationRequired(true);
+end
+
+rule "Duplicate billing requires approval"
+when
+    $ticket : Ticket(category == "BILLING", duplicatePayment == true)
+then
+    $ticket.setApprovalRequired(true);
+end
+
+rule "High value refund requires manager approval"
+when
+    $ticket : Ticket(refundAmount > 10000)
+then
+    $ticket.setApprovalRequired(true);
+end

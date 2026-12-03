@@ -1,0 +1,58 @@
+CUSTOMER SUPPORT HANDBOOK
+
+1. PAYMENT MANAGEMENT
+
+1.1 Duplicate Payments
+
+When a customer reports a duplicate payment, the support agent must first
+verify both transaction IDs.
+
+The agent must check the transaction amount, transaction date and payment
+status.
+
+If both transactions are successful and belong to the same customer
+subscription, the case should be marked as a possible duplicate payment.
+
+1.2 Refund Processing
+
+A refund request must be initiated only after duplicate payment verification.
+
+The support agent must create a refund request with the billing department.
+
+Refunds require approval according to the company refund policy.
+
+After approval, the refund is processed to the original payment method.
+
+2. SUBSCRIPTION MANAGEMENT
+
+2.1 Subscription Cancellation
+
+Customers can request subscription cancellation through the support portal.
+
+The support agent must verify customer identity before processing
+cancellation.
+
+2.2 Subscription Renewal
+
+Subscriptions are renewed according to the customer's selected billing cycle.
+
+If a renewal payment fails, the customer should be notified and given an
+opportunity to update the payment method.
+
+3. TECHNICAL SUPPORT
+
+3.1 Login Issues
+
+If a customer cannot log in, first verify the registered email address.
+
+Check whether the account is locked.
+
+If the account is locked, follow the account recovery procedure.
+
+3.2 Password Reset
+
+Customers can request a password reset using their registered email address.
+
+A password reset link must be sent to the registered email address.
+
+The link should be used within its validity period.

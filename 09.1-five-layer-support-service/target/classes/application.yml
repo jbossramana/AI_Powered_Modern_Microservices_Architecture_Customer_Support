@@ -1,0 +1,49 @@
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: customer-support-service
+
+  datasource:
+    url: jdbc:h2:mem:supportdb;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+
+  ai:
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      chat:
+        model: ${OLLAMA_CHAT_MODEL:llama3.2:latest}
+        keep-alive: 30m
+        temperature: 0.2
+        num-predict: 128
+        num-ctx: 2048
+
+    mcp:
+      client:
+        name: customer-support-agent
+        version: 1.0.0
+        type: SYNC
+        streamable-http:
+          connections:
+            billing-server:
+              url: ${BILLING_MCP_URL:http://localhost:8082}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+app:
+  ml-service-url: ${ML_SERVICE_URL:http://localhost:8001}
+  billing-service-url: ${BILLING_SERVICE_URL:http://localhost:8082}
+  ollama-embedding-model: ${OLLAMA_EMBEDDING_MODEL:nomic-embed-text}

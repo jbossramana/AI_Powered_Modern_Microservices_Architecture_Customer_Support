@@ -1,0 +1,24 @@
+withChunkSize(800): Sets the target maximum chunk size to approximately 800 tokens.
+
+
+
+withMinChunkSizeChars(350): Ensures chunks generally contain at least 350 characters by merging smaller chunks where possible.
+
+
+
+withMinChunkLengthToEmbed(5): Skips chunks containing fewer than 5 characters during embedding.
+
+
+
+withMaxNumChunks(10000): Limits the maximum number of chunks generated per document to 10,000.
+
+
+
+withKeepSeparator(true): Retains separators (such as newlines and delimiters) when splitting text.
+
+
+similarityThreshold(0.45): Retrieves only documents whose similarity score meets the minimum threshold of 0.45.
+
+
+
+topK(4): Returns a maximum of 4 most relevant document chunks for the user's query.

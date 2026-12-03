@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-ai-groq-multi-iteration-support
+  ai:
+    openai:
+      api-key: 
+      base-url: https://api.groq.com/openai/v1
+      chat:
+        options:
+          model: openai/gpt-oss-120b
+          temperature: 0.1

@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: customer-support-hierarchical-rag
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        model: llama3.2
+        options:
+          temperature: 0.2
+      embedding:
+        model: nomic-embed-text
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 20MB
+
+app:
+  storage:
+    vector-file: ./data/child-vectors.json
+    parent-file: ./data/parent-documents.properties
